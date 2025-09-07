@@ -1,0 +1,78 @@
+/* Resetear estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Epunda Slab", serif;
+    background-color: gainsboro;
+}
+
+.nav-bar {
+    padding: 20px;
+    color: #fff;
+    background-color: #3b81b0;
+    /* Flexbox */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.nav-bar a {
+    color: #d9e923;
+}
+
+.imagenes {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagenes p {
+    margin: 20px;
+}
+
+.imagenes img {
+    margin-left: 90px;
+    border-radius: 7px;
+    width: 300px;
+    height: 210px;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-2 img {
+    margin-left: 90px;
+    border-radius: 7px;
+    width: 300px;
+    height: 210px;
+}
+
+.row-2 p {
+    margin: 20px;
+}
+
+.info {
+    color: #fff;
+    background-color: #032f75;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 10px;
+}
+
+.info h1 {
+    margin-top: 6px;
+    text-align: center;
+}
+
+.info p {
+    margin-bottom: 10px;
+}
